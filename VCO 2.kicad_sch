@@ -10877,7 +10877,7 @@
 				)
 			)
 		)
-		(property "Value" "1000pF f"
+		(property "Value" "1nF f"
 			(at 68.58 189.23 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11120,7 +11120,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF c"
+		(property "Value" "10μF c"
 			(at 173.99 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13533,7 +13533,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1μF c"
+		(property "Value" "100nF c"
 			(at 90.17 253.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14651,7 +14651,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1μF c"
+		(property "Value" "100nF c"
 			(at 205.74 267.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15585,7 +15585,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1μF c"
+		(property "Value" "100nF c"
 			(at 205.74 255.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17657,7 +17657,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1μF c"
+		(property "Value" "100nF c"
 			(at 129.54 269.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18057,7 +18057,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1μF c"
+		(property "Value" "100nF c"
 			(at 129.54 253.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19237,7 +19237,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1μF c"
+		(property "Value" "100nF c"
 			(at 90.17 269.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20638,7 +20638,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1μF c"
+		(property "Value" "100nF c"
 			(at 176.53 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
