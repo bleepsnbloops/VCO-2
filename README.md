@@ -1,1 +1,1 @@
-# This repository as moved to -> [HERE](https://github.com/bleepsnbloops/VCO-2)
+# This repository has moved to -> [HERE](https://github.com/bleepsnbloops/VCO-2)
